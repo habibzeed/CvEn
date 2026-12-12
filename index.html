@@ -30,6 +30,7 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#experience">Experience</a>
+        <a href="#portfolio">Portfolio</a>
         <a href="#certifications">Certifications</a>
         <a href="#contact" class="btn-nav">Contact Me</a>
       </nav>
@@ -57,8 +58,8 @@
           </p>
 
           <div class="hero-actions">
-            <a href="#contact" class="btn btn-primary">
-              Contact Me
+            <a href="#portfolio" class="btn btn-primary">
+              View Portfolio
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
             </a>
             <a href="assets/CV_Habib_Zaid_Abdillah_English.pdf" download class="btn btn-secondary">
@@ -250,8 +251,59 @@
       </div>
     </section>
 
+    <!-- Featured Portfolio & Projects Section -->
+    <section id="portfolio" class="section">
+      <div class="container">
+        <div class="section-header center">
+          <h2>Featured Portfolio &amp; Case Studies</h2>
+          <p>Practical demonstrations combining manufacturing continuous improvement (Kaizen / Six Sigma) and IT digitalization.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="card" style="display: flex; flex-direction: column; justify-content: space-between; gap: 18px;">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+                <div class="card-icon amber" style="margin-bottom: 0;">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                </div>
+                <span class="badge-year">A3 Report &bull; PDF</span>
+              </div>
+              <h3>Kaizen &amp; Six Sigma: CNC G-Code Analysis (Fender)</h3>
+              <p>A 1-page A3 industrial improvement report based on my thesis at PT Hanken Indonesia—analyzing CNC G-Code toolpaths using DMAIC &amp; Kaizen to reduce air-cutting motion and improve cycle time efficiency.</p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <a href="assets/A3_Report_Kaizen_CNC_Fender.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 9px 18px; font-size: 0.85rem;">
+                View A3 Report (PDF)
+              </a>
+              <a href="assets/A3_Report_Kaizen_CNC_Fender.pdf" download class="btn btn-secondary" style="padding: 9px 18px; font-size: 0.85rem;">
+                Download
+              </a>
+            </div>
+          </article>
+
+          <article class="card" style="display: flex; flex-direction: column; justify-content: space-between; gap: 18px;">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+                <div class="card-icon emerald" style="margin-bottom: 0;">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                </div>
+                <span class="badge-year">Live Web App</span>
+              </div>
+              <h3>Digital 5S Checklist &amp; Shift Handover Log</h3>
+              <p>An interactive shop-floor web application to digitalize 5S &amp; HSE inspections, record daily shift production output/rejects, calculate real-time area readiness scores, and export logs to Excel (CSV).</p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <a href="shift-5s-app.html" class="btn btn-primary" style="padding: 9px 18px; font-size: 0.85rem;">
+                Open Live Demo &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <!-- Certifications Section -->
-    <section id="certifications" class="section">
+    <section id="certifications" class="section section-alt">
       <div class="container">
         <div class="section-header center">
           <h2>Certifications &amp; Credentials</h2>
@@ -284,7 +336,7 @@
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="section section-alt">
+    <section id="contact" class="section">
       <div class="container">
         <div class="section-header center">
           <h2>Let's Connect &amp; Collaborate</h2>
