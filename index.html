@@ -37,12 +37,6 @@
         <span class="brand-name">Habib Zaid</span>
       </a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Open Navigation" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
       <nav class="nav-links" id="navLinks">
         <a href="#home" data-i18n="navHome">Home</a>
         <a href="#about" data-i18n="navAbout">About</a>
@@ -50,9 +44,17 @@
         <a href="#experience" data-i18n="navExp">Experience</a>
         <a href="#portfolio" data-i18n="navPort">Portfolio</a>
         <a href="#certifications" data-i18n="navCert">Certifications</a>
-        <button type="button" class="btn-lang" id="langToggle" onclick="toggleLanguage()">EN / ID</button>
         <a href="#contact" class="btn-nav" data-i18n="navContact">Contact Me</a>
       </nav>
+
+      <div style="display: flex; align-items: center; gap: 10px;">
+        <button type="button" class="btn-lang" id="langToggle">EN / ID</button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open Navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -333,4 +335,4 @@
           <div class="cert-card">
             <div class="cert-badge">BNSP</div>
             <h3 data-i18n="c1Title">Intermediate Network Administrator</h3>
-            <p class="cert-issuer" data-i18n="c1Issuer">Indonesian Professional Certification Au
+            <p class="cert-issuer
