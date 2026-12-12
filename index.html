@@ -434,13 +434,11 @@
       const fullBody = encodeURIComponent('Hello Habib Zaid Abdillah,\n\n' + message + '\n\nBest regards,\n' + name);
       window.location.href = `mailto:habib.zaid21@gmail.com?subject=${fullSubject}&body=${fullBody}`;
     });
-  </script>
-  <script>
-  function gantiBahasa() {
+    function gantiBahasa() {
     document.body.classList.toggle('mode-id');
     const isIndo = document.body.classList.contains('mode-id');
     document.getElementById('langBtn').textContent = isIndo ? 'ID / EN' : 'EN / ID';
-  }
+    }
   </script>
   
 </body>
