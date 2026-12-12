@@ -18,7 +18,8 @@
         <span class="brand-badge">HZ</span>
         <span class="brand-name">Habib Zaid</span>
       </a>
-
+<button type="button" class="btn-lang" id="langBtn">EN / ID</button>
+      
       <button class="menu-toggle" id="menuToggle" aria-label="Open Navigation" aria-expanded="false">
         <span></span>
         <span></span>
@@ -430,6 +431,14 @@
       const fullBody = encodeURIComponent('Hello Habib Zaid Abdillah,\n\n' + message + '\n\nBest regards,\n' + name);
       window.location.href = `mailto:habib.zaid21@gmail.com?subject=${fullSubject}&body=${fullBody}`;
     });
+  
+  const langBtn = document.getElementById('langBtn');
+
+  langBtn.onclick = function () {
+    document.body.classList.toggle('mode-id');
+    const isIndo = document.body.classList.contains('mode-id');
+    langBtn.textContent = isIndo ? 'ID / EN' : 'EN / ID';
+  };
   </script>
   
 </body>
