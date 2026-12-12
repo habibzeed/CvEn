@@ -71,6 +71,11 @@ img {
   align-items: center;
   justify-content: space-between;
 }
+.nav-actions { display: flex; align-items: center; gap: 10px; }
+    .btn-ghost {
+      border: 1px solid var(--border); background: var(--bg-card); color: var(--text-main);
+      padding: 7px 14px; border-radius: 999px; font-size: 0.82rem; font-weight: 600; cursor: pointer;
+    }
 
 .brand {
   display: flex;
