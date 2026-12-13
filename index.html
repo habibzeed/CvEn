@@ -431,7 +431,7 @@
       const fullBody = encodeURIComponent('Hello Habib Zaid Abdillah,\n\n' + message + '\n\nBest regards,\n' + name);
       window.location.href = `mailto:habib.zaid21@gmail.com?subject=${fullSubject}&body=${fullBody}`;
     });
-  
+  document.addEventListener('DOMContenLoaded',function(){
   const langBtn = document.getElementById('langBtn');
 
   langBtn.onclick = function () {
@@ -439,6 +439,7 @@
     const isIndo = document.body.classList.contains('mode-id');
     langBtn.textContent = isIndo ? 'ID / EN' : 'EN / ID';
   };
+  });
   </script>
   
 </body>
